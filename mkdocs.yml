@@ -1,0 +1,7 @@
+site_name: CoiAnime
+site_url: https://coianime.com/
+theme:
+  name: material
+  language: vi
+nav:
+  - Trang chủ: index.md
